@@ -3,4 +3,4 @@ robotframework-c8y @ git+https://github.com/reubenmiller/robotframework-c8y.git@
 robotframework-devicelibrary[docker] @ git+https://github.com/reubenmiller/robotframework-devicelibrary.git@1.24.2
 robotframework-debuglibrary~=2.5.0
 robotframework-retryfailed~=0.2.0
-robotframework-pabot~=5.2.2
+robotframework-pabot~=5.3.0
